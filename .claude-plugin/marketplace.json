@@ -1,0 +1,19 @@
+{
+  "name": "app-store-mcp",
+  "owner": {
+    "name": "omert11"
+  },
+  "metadata": {
+    "description": "Manage Google Play, Apple App Store & Huawei AppGallery deployments via Fastlane",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "app-store-mcp",
+      "description": "App store deployment MCP server powered by Fastlane",
+      "source": "./",
+      "skills": ["./skills/app-publisher"],
+      "mcpServers": "./.mcp.json"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[project]
+name = "app-store-mcp"
+version = "1.0.0"
+description = "MCP server for managing Google Play, Apple App Store & Huawei AppGallery deployments via Fastlane"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "omert11" }]
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+app-store-mcp = "server:mcp.run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,14 @@
+{
+  "name": "app-store-mcp",
+  "version": "1.0.0",
+  "description": "Manage Google Play, Apple App Store & Huawei AppGallery deployments via Fastlane",
+  "author": {
+    "name": "omert11",
+    "url": "https://github.com/omert11"
+  },
+  "repository": "https://github.com/omert11/app-store-mcp",
+  "license": "MIT",
+  "keywords": ["fastlane", "google-play", "app-store", "huawei", "app-publishing", "mcp"],
+  "skills": ["./skills/app-publisher"],
+  "mcpServers": "./.mcp.json"
+}
