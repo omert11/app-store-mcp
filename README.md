@@ -29,13 +29,13 @@ MCP server for managing Google Play, Apple App Store, and Huawei AppGallery depl
 ```bash
 git clone https://github.com/omert11/app-store-mcp.git
 cd app-store-mcp
-pip install -e .
+uv venv && uv pip install -e .
 ```
 
 Add to Claude Code:
 
 ```bash
-claude mcp add app-store-mcp -- python /path/to/app-store-mcp/server.py
+claude mcp add app-store-mcp -- uv run --directory /path/to/app-store-mcp python server.py
 ```
 
 ## Configuration
